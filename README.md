@@ -1,60 +1,56 @@
+# 🛒 E-Commerce Sales Dashboard | Power BI
 
-# Project Title
+## 📌 Project Overview
 
-A brief description of what this project does and who it's for
+The **E-Commerce Sales Dashboard** is an interactive business intelligence project developed using Microsoft Power BI. It provides meaningful insights into sales performance, profit trends, customer behavior, product categories, and payment methods.
 
-# E-commerence-Sales-Dashboard Using Power BI
+The dashboard helps businesses monitor key performance indicators (KPIs), identify sales trends, and make data-driven business decisions.
 
-This project is an interactive E-Commerce Sales Dashboard built using Power BI. It provides insights into sales performance, profit trends, customer behavior, and payment patterns to support data-driven decision-making.
+## 🎯 Key Features
 
-📌 Key Features
+- 📈 Sales and Profit Analysis
+- 🏆 Top Performing States and Customers
+- 🛍️ Category and Sub-Category Analysis
+- 💳 Payment Mode Distribution
+- 📅 Monthly Profit Trends
+- 🎛️ Interactive Filters for Quarter and State Selection
+- 📊 Interactive Data Visualizations
 
-📈 Sales & Profit Analysis
-🏆 Top Performing States & Customers
-🛍️ Category & Sub-Category Insights
-💳 Payment Mode Distribution
-📅 Monthly Profit Trends
-🎛️ Interactive Filters (Quarter & State Selection)
-📊 Dashboard Insights
+## 📊 Dashboard KPIs
 
-Total Sales: 438K
-Total Quantity Sold: 5615
-Total Profit: 37K
-Ad Spend: 121.01K
-🔍 Key Observations:
-Maharashtra generates the highest revenue
-Clothing category contributes the most sales (~62%)
-COD is the most used payment method (~43%)
-Profit varies significantly across months (seasonal trend)
-Printers, Sarees, and Bookcases are top sub-categories
+| KPI | Value |
+|---|---:|
+| Total Sales | 438K |
+| Total Quantity Sold | 5,615 |
+| Total Profit | 37K |
+| Ad Spend | 121.01K |
 
-🛠️ Tools & Technologies Used
-Power BI
-Data Cleaning & Transformation
-Data Visualization
-Business Intelligence
-📂 Dataset
-Contains e-commerce sales data including:
-Orders
-Customer details
-Product categories
-Payment modes
-Sales & profit data
+## 🔍 Key Business Insights
 
-(You can upload your dataset or mention source here)
+- **Maharashtra** generates the highest revenue among the states.
+- **Clothing** contributes approximately 62% of total sales.
+- **Cash on Delivery (COD)** is the most frequently used payment method, accounting for approximately 43%.
+- Profit varies significantly across months, indicating seasonal sales trends.
+- **Printers, Sarees, and Bookcases** are among the top-performing sub-categories.
 
-📸 Dashboard Preview
+## 🛠️ Tools & Technologies
 
- 📥 How to Use
+- **Microsoft Power BI** – Dashboard development and visualization.
+- **Data Cleaning & Transformation** – Preparing and processing raw data.
+- **Data Visualization** – Presenting business insights through charts and graphs.
+- **Business Intelligence** – Analyzing sales performance and business trends.
 
-Download the .pbix file from this repository
-Open it in Power BI Desktop
-Explore the dashboard using filters and visuals
+## 📂 Dataset Description
 
-🎯 Project Purpose
+The dataset contains e-commerce sales information, including:
 
-This project was created to:
+- Order Details
+- Customer Information
+- Product Categories
+- Sub-Categories
+- Payment Modes
+- Sales Data
+- Profit Data
+- Advertising Spend
 
-Practice real-world data analysis
-Build interactive dashboards
-Strengthen Power BI skills
+## 📸 Dashboard
