@@ -54,3 +54,5 @@ The dataset contains e-commerce sales information, including:
 - Advertising Spend
 
 ## 📸 Dashboard
+
+<img width="1323" height="741" alt="Screenshot 2026-06-10 074657 (2)" src="https://github.com/user-attachments/assets/ef7c7a53-6fe8-4207-945d-229f9fdee07b" />
